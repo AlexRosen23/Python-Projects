@@ -146,4 +146,4 @@ GitHub Actions is enabled on this repository, but it has no workflow files, so n
 ## Related
 
 - The EKG sequence: [OEIS A064413](https://oeis.org/A064413).
-- No license file is included, so default copyright applies.
+- MIT License, Copyright (c) 2026 Alex T. Rosen. See [LICENSE](LICENSE).

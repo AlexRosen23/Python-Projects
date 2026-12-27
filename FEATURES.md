@@ -111,7 +111,7 @@ The two files are independent. Neither imports the other.
 
 - The blocker only handles one pair of squares; it does not look at the whole board or at which squares are already taken.
 - The shared-factor test is quadratic-ish; fine for small `n`.
-- No license file, so default copyright applies.
+- MIT License (see LICENSE).
 
 ## 9. Change log
 
